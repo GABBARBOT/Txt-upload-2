@@ -5,7 +5,7 @@ from os import environ
 
 API_ID = int(environ.get("API_ID", "26184715"))
 API_HASH = environ.get("API_HASH", "7fc42fe25c89660b4e0b00dd7aa0beb1")
-BOT_TOKEN = environ.get("BOT_TOKEN", "7969383923:AAH0f1LtxGuesqXK3Xwtp3SUgY2Q8HPyLKU")
+BOT_TOKEN = environ.get("BOT_TOKEN", "8410957916:AAHRHjMAbdBNvGbfyCtaSo0BxErqcLZkiTg")
 
 OWNER = int(environ.get("OWNER", "1182777261"))
 CREDIT = environ.get("CREDIT", "♻️GABBAR♻️")
@@ -23,5 +23,6 @@ if int(OWNER) not in AUTH_USERS:
 api_url = "http://master-api-v3.vercel.app/"
 api_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiNzkxOTMzNDE5NSIsInRnX3VzZXJuYW1lIjoi4p61IFtvZmZsaW5lXSIsImlhdCI6MTczODY5MjA3N30.SXzZ1MZcvMp5sGESj0hBKSghhxJ3k1GTWoBUbivUe1I"
 # .....,.....,.......,...,.......,....., .....,.....,.......,...,.
+
 
 
